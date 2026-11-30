@@ -30,8 +30,8 @@ Glavni namen projekta je izdelava logotipa Steam s pomočjo Bézierjevih krivulj
 
 | Datoteka | Opis |
 |---|---|
-| `index.html` | Glavna prijavna stran |
-| `logo.html` | Prikaz in risanje logotipa |
+| `login.html` | Prijavna stran |
+| `index.html` | Glavna stran in prikaz in risanje logotipa |
 | `style.css` | Oblikovanje spletnih strani |
 | `script.js` | Preverjanje vnosa |
 | `images/` | Slike, logotipi in QR koda |
